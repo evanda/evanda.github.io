@@ -110,7 +110,7 @@ dialog{position:fixed}
   </div>
   <div class="bar">
     <div><span class="lbl" id="titleLbl">Puzzle</span><span class="val" id="titleVal">#1</span></div>
-    <div><span class="lbl">Par</span><span class="val" id="parVal">7</span></div>
+    <div><span class="lbl">Fewest</span><span class="val" id="parVal">11</span></div>
     <div><span class="lbl">Moves</span><span class="val" id="movesVal">0</span></div>
     <div><span class="lbl">Time</span><span class="val" id="timeVal">0:00</span></div>
   </div>
@@ -130,8 +130,8 @@ dialog{position:fixed}
     <label>Width <input type="range" id="aW" min="5" max="14" value="8"><output id="aWo">8</output></label>
     <label>Height <input type="range" id="aH" min="5" max="14" value="10"><output id="aHo">10</output></label>
     <label>Wall density <input type="range" id="aD" min="8" max="30" value="18"><output id="aDo">18%</output></label>
-    <label>Par low <input type="range" id="aP0" min="2" max="20" value="7"><output id="aP0o">7</output></label>
-    <label>Par high <input type="range" id="aP1" min="2" max="22" value="9"><output id="aP1o">9</output></label>
+    <label>Fewest from <input type="range" id="aP0" min="2" max="20" value="10"><output id="aP0o">10</output></label>
+    <label>Fewest to <input type="range" id="aP1" min="2" max="22" value="12"><output id="aP1o">12</output></label>
     <div class="row" style="margin-top:8px"><button class="secondary" id="aGo">Make puzzle</button><button class="secondary" id="aCopy">Copy votes</button></div>
   </div>
 </div>
@@ -140,7 +140,7 @@ dialog{position:fixed}
   <button class="icon close" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   <h2 id="doneTitle">Home!</h2>
   <div class="stars" id="doneStars"></div>
-  <div class="big"><div><b id="dScore">0</b><span>Score</span></div><div><b id="dMoves">0</b><span id="dPar">par 7</span></div><div><b id="dTime">0:00</b><span>Time</span></div></div>
+  <div class="big"><div><b id="dScore">0</b><span>Score</span></div><div><b id="dMoves">0</b><span id="dPar">moves</span></div><div><b id="dTime">0:00</b><span>Time</span></div></div>
   <pre id="sharePre" tabindex="0"></pre>
   <div class="row"><button class="primary" id="copyBtn">Copy result</button></div>
   <div class="row" id="voteRow" style="margin-top:10px" hidden><button class="secondary" data-vote="easy">Too easy</button><button class="secondary" data-vote="right">Just right</button><button class="secondary" data-vote="hard">Too hard</button></div>
@@ -152,7 +152,7 @@ dialog{position:fixed}
   <button class="icon close" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   <h2>Your daily</h2>
   <div class="stats"><div><b id="sPlayed">0</b><span>Played</span></div><div><b id="sStreak">0</b><span>Streak</span></div><div><b id="sBest">0</b><span>Best streak</span></div><div><b id="sAvg">0</b><span>Avg score</span></div></div>
-  <div class="stats"><div><b id="sPar">0</b><span>On par</span></div><div><b id="sFast">–</b><span>Fastest</span></div><div><b id="sPrac">0</b><span>Practice</span></div><div><b id="sPracPar">0</b><span>Practice par</span></div></div>
+  <div class="stats"><div><b id="sPar">0</b><span>Fewest hit</span></div><div><b id="sFast">–</b><span>Fastest</span></div><div><b id="sPrac">0</b><span>Practice</span></div><div><b id="sPracPar">0</b><span>Practice fewest</span></div></div>
   <p class="small" id="sNext"></p>
 </dialog>
 
@@ -165,7 +165,8 @@ dialog{position:fixed}
     <li>It rolls until it hits a wall. It can't stop in open floor.</li>
     <li>Roll it over the hole and it drops in. That's a win.</li>
   </ol>
-  <p><b>Score</b> starts at 1000. Each move over par costs 100 and each second costs 5. Three stars means you matched par.</p>
+  <p><b>Fewest</b> is the smallest number of moves that can solve the board. A solver works it out for every puzzle, so you can match it but never beat it.</p>
+  <p><b>Score</b> starts at 1000. Each move over the fewest costs 100 and each second costs 5. Three stars means you matched the fewest, two means you were within 2.</p>
   <p><b>Restart</b> puts the marble back. Your moves and the clock keep counting.</p>
   <p>Everyone gets the same Daily puzzle. Practice has endless boards from Easy to Expert.</p>
 </dialog>
@@ -195,12 +196,13 @@ const Core = (() => {
     return h;
   }
 
+  // par = the solver's fewest possible moves. ways = most shortest routes allowed (fewer is harder).
   const LEVELS = {
-    easy:   { name: 'Easy',   w: 7,  h: 7,  dens: [0.16, 0.24], par: [4, 5] },
-    medium: { name: 'Medium', w: 8,  h: 9,  dens: [0.15, 0.22], par: [6, 8] },
-    hard:   { name: 'Hard',   w: 9,  h: 11, dens: [0.14, 0.20], par: [9, 11] },
-    expert: { name: 'Expert', w: 10, h: 12, dens: [0.13, 0.19], par: [12, 15] },
-    daily:  { name: 'Daily',  w: 8,  h: 10, dens: [0.15, 0.21], par: [7, 9] },
+    easy:   { name: 'Easy',   w: 7,  h: 8,  dens: [0.16, 0.24], par: [5, 6],   ways: 4 },
+    medium: { name: 'Medium', w: 8,  h: 10, dens: [0.15, 0.21], par: [8, 10],  ways: 3 },
+    hard:   { name: 'Hard',   w: 10, h: 12, dens: [0.13, 0.19], par: [12, 14], ways: 2 },
+    expert: { name: 'Expert', w: 11, h: 13, dens: [0.12, 0.18], par: [15, 18], ways: 2 },
+    daily:  { name: 'Daily',  w: 9,  h: 11, dens: [0.14, 0.20], par: [10, 12], ways: 2 },
   };
 
   // Roll from cell p in dir on grid g. Returns where it ends and whether it fell in the hole.
@@ -317,7 +319,7 @@ const Core = (() => {
     g.goal = best[(r() * best.length) | 0];
     const sol = solve(g);
     if (sol.par !== top) return null; // should not happen, guard anyway
-    if (sol.ways > 4) return null; // too many easy routes
+    if (sol.ways > (L.ways || 4)) return null; // too many easy routes
     // Traps are fine, but not a board that is mostly traps.
     let stuck = 0;
     for (const v of sol.left.values()) if (v === Infinity) stuck++;
@@ -402,7 +404,7 @@ function loadPractice(seed) {
 function loadAlpha() {
   const L = { name: 'Lab', w: +$('aW').value, h: +$('aH').value, dens: [+$('aD').value / 100 - 0.02, +$('aD').value / 100 + 0.02], par: [+$('aP0').value, Math.max(+$('aP0').value, +$('aP1').value)] };
   Core.LEVELS.lab = L;
-  try { P = Core.make('lab', (Math.random() * 2 ** 31) >>> 0); } catch { hint('No board fits those sliders. Try a lower par or a bigger grid.', true); return false; }
+  try { P = Core.make('lab', (Math.random() * 2 ** 31) >>> 0); } catch { hint('No board fits those sliders. Try a lower move count or a bigger grid.', true); return false; }
   P.label = 'Lab';
   newRun();
   return true;
@@ -490,7 +492,7 @@ function move(dir) {
     sfx.clack();
     const m = $('marble'); m.classList.remove('bump'); void m.offsetWidth; m.classList.add('bump');
     if (after === Infinity) { hint('No way to the hole from here. Restart.', true); sfx.stuck(); }
-    else hint(G.moves > P.par ? 'Over par. You can still finish.' : 'Swipe to roll');
+    else hint(G.moves > P.par ? 'Past the fewest possible. You can still finish.' : 'Swipe to roll');
     snap();
     if (G.queued) { const q = G.queued; G.queued = null; move(q); }
   }, ms);
@@ -526,16 +528,16 @@ function finish() {
 function shareText(r) {
   const st = '⭐'.repeat(stars(r.moves, r.par));
   const head = mode === 'daily' ? `Holey Roller #${P.num} ${st}` : `Holey Roller practice · ${P.label} ${st}`;
-  const line = `${r.moves} moves (par ${r.par}) · ${fmt(r.secs)} · ${r.score}`;
+  const line = `${r.moves} moves (fewest ${r.par}) · ${fmt(r.secs)} · ${r.score}`;
   const dots = [...r.log].map((c) => EMO[c]).join('');
   const link = mode === 'practice' ? GAME_URL + `#${level}-${P.seed}` : GAME_URL;
   return [head, line, dots, link].join('\n');
 }
 function showDone(r, note) {
   const n = stars(r.moves, r.par);
-  $('doneTitle').textContent = r.moves <= r.par ? (r.moves < r.par ? 'Under par!' : 'Perfect roll!') : n === 2 ? 'Home!' : 'Made it home';
+  $('doneTitle').textContent = r.moves <= r.par ? 'Fewest possible!' : n === 2 ? 'Home!' : 'Made it home';
   $('doneStars').innerHTML = '★'.repeat(n) + '<s>' + '★'.repeat(3 - n) + '</s>';
-  $('dScore').textContent = r.score; $('dMoves').textContent = r.moves; $('dPar').textContent = `moves · par ${r.par}`; $('dTime').textContent = fmt(r.secs);
+  $('dScore').textContent = r.score; $('dMoves').textContent = r.moves; $('dPar').textContent = `moves · fewest ${r.par}`; $('dTime').textContent = fmt(r.secs);
   $('sharePre').textContent = shareText(r);
   $('dNext').textContent = mode === 'daily' ? 'Practice' : 'Next puzzle';
   $('voteRow').hidden = mode !== 'alpha';
@@ -565,10 +567,10 @@ function setMode(m, seed) {
     $('cover').hidden = false;
     $('coverTitle').textContent = `Daily #${P.num}`;
     if (rec) {
-      $('coverText').textContent = `Solved in ${rec.moves} moves (par ${rec.par}), ${fmt(rec.secs)}. Score ${rec.score}.`;
+      $('coverText').textContent = `Solved in ${rec.moves} moves (fewest possible ${rec.par}), ${fmt(rec.secs)}. Score ${rec.score}.`;
       $('startBtn').textContent = 'See result';
     } else {
-      $('coverText').textContent = `Get the ball to the hole in ${P.par} moves. Swipe to roll; it only stops at walls. The clock starts when you tap Start.`;
+      $('coverText').textContent = `Get the ball to the hole. It can be done in ${P.par} moves. Swipe to roll; it only stops at walls. The clock starts when you tap Start.`;
       $('startBtn').textContent = 'Start';
     }
     hint(rec ? 'Come back tomorrow for a new one' : 'Swipe or use arrow keys');
