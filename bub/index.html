@@ -242,12 +242,32 @@
     .feature-row-pair + .feature-row-pair {
       border-top: 1px solid var(--border);
     }
-    .feature-showcase > .feature-row-pair:first-child {
-      padding-top: 0;
-    }
     .feature-showcase > .feature-row-pair:last-child {
       padding-bottom: 0;
     }
+    .feature-group-label {
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      padding-top: 2.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .feature-group-label:first-child {
+      padding-top: 0;
+      border-top: none;
+    }
+    .feature-group-label + .feature-row-pair {
+      padding-top: 1.25rem;
+      border-top: none;
+    }
+    .feature-cell .feature-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+    }
+    .feature-cell .feature-card strong { color: var(--text); }
     .feature-cell {
       display: flex;
       flex-direction: column;
@@ -540,76 +560,140 @@
   </p>
 
   <div class="feature-showcase">
+    <div class="feature-group-label">Read</div>
     <div class="feature-row-pair">
       <div class="feature-cell">
         <div class="feature-text">
           <span class="feature-icon">🖍️</span>
-          <h3>Bookmarks &amp; Highlights</h3>
+          <h3>Highlights, Bookmarks &amp; Notes</h3>
           <p>
-            Bookmark verses and mark them with multi-color highlights that persist on
-            your device. Large, easy-to-tap highlight colors make marking up a passage quick.
+            Highlight verses in four colors, bookmark one with a single tap and sort
+            bookmarks into categories, and write your own notes. A dot in the margin marks
+            every verse with a note. Swipe left or right to turn the chapter.
           </p>
         </div>
         <figure class="screenshot feature-shot" data-full="images/reader.png">
-          <img src="images/thumbs/reader.png" alt="Bible reader with a highlighted verse" loading="lazy" />
+          <img src="images/thumbs/reader.png" alt="John 3 with highlighted verses and a note marker" loading="lazy" />
         </figure>
       </div>
       <div class="feature-cell">
         <div class="feature-text">
           <span class="feature-icon">📖</span>
-          <h3>Versions, Languages, Interlinear</h3>
+          <h3>Six Translations, Side by Side</h3>
           <p>
-            Read in the Berean Standard Bible (default) or King James Version, with
-            adjustable text size, previous / next chapter navigation, and a bilingual
-            interlinear — tap any word to see the original Greek or Hebrew inline.
+            Read the Berean Standard Bible (default), King James, World English Bible,
+            American Standard Version, Young's Literal or Darby. Pick a second translation
+            to compare, verse by verse or in two columns.
           </p>
         </div>
-        <figure class="screenshot feature-shot" data-full="images/interlinear.png">
-          <img src="images/thumbs/interlinear.png" alt="Interlinear Greek text below each word in John 1" loading="lazy" />
+        <figure class="screenshot feature-shot" data-full="images/compare.png">
+          <img src="images/thumbs/compare.png" alt="Psalm 23 in the BSB compared verse by verse with the KJV" loading="lazy" />
         </figure>
       </div>
       <div class="feature-cell">
         <div class="feature-text">
-          <span class="feature-icon">🔧</span>
-          <h3>Verse Utility Belt</h3>
+          <span class="feature-icon">🔤</span>
+          <h3>Interlinear</h3>
           <p>
-            Select any verse to open a context panel: Strong's definitions, era-filtered
-            commentary from 200+ Church Fathers and Reformers — Augustine, Calvin, Luther,
-            Spurgeon — cross-references, and related classic hymns. Copy or share any verse.
+            In the BSB and WEB, turn on the interlinear to see the Hebrew or Greek under
+            every English phrase, and tap any word for its Strong's entry. Words the
+            translators added are labelled as such.
           </p>
         </div>
-        <figure class="screenshot feature-shot" data-full="images/commentary.png">
-          <img src="images/thumbs/commentary.png" alt="Era-filtered commentary from John Chrysostom in the verse utility belt" loading="lazy" />
+        <figure class="screenshot feature-shot" data-full="images/interlinear.png">
+          <img src="images/thumbs/interlinear.png" alt="John 1 with the original Greek under each phrase" loading="lazy" />
         </figure>
       </div>
       <div class="feature-cell">
         <div class="feature-text">
           <span class="feature-icon">🔍</span>
-          <h3>Full-Text Search &amp; Cross-References</h3>
+          <h3>Search</h3>
           <p>
-            Search the full text of all of scripture, examine the original Hebrew or
-            Greek with Strong's definitions, and trace ~340,000 cross-references
-            linking related passages across the whole Bible.
+            Search the full text of the Bible, or type a reference like "John 3:16" or a
+            book name to jump straight there.
           </p>
         </div>
         <figure class="screenshot feature-shot" data-full="images/search.png">
-          <img src="images/thumbs/search.png" alt="Full-text search results across scripture" loading="lazy" />
+          <img src="images/thumbs/search.png" alt="Search results for living water" loading="lazy" />
         </figure>
       </div>
     </div>
+
+    <div class="feature-group-label">Study</div>
+    <div class="feature-row-pair">
+      <div class="feature-cell">
+        <div class="feature-text">
+          <span class="feature-icon">🔧</span>
+          <h3>Verse Utility Belt</h3>
+          <p>
+            Tap any verse for its tools: commentary from Church Fathers, Reformers and
+            preachers, filtered by era and showing the year each work was written where it's known;
+            ~340,000 cross-references; and related classic hymns with their words.
+            Select a run of verses to copy, highlight or note them together.
+          </p>
+        </div>
+        <figure class="screenshot feature-shot" data-full="images/commentary.png">
+          <img src="images/thumbs/commentary.png" alt="Commentary on John 3:16 in the verse utility belt" loading="lazy" />
+        </figure>
+      </div>
+      <div class="feature-cell">
+        <div class="feature-text">
+          <span class="feature-icon">🔬</span>
+          <h3>Word Study</h3>
+          <p>
+            See each original word's Strong's definition, its parsing (tense, voice and
+            mood in Greek; stem and form in Hebrew) and a gloss. "Find all occurrences"
+            lists every verse that uses the same Hebrew or Greek word, and you can look
+            up any Strong's number directly.
+          </p>
+        </div>
+        <figure class="screenshot feature-shot" data-full="images/word-study.png">
+          <img src="images/thumbs/word-study.png" alt="Word study for 'loved' in John 3:16" loading="lazy" />
+        </figure>
+      </div>
+      <div class="feature-cell">
+        <div class="feature-text">
+          <span class="feature-icon">📚</span>
+          <h3>Easton's Bible Dictionary</h3>
+          <p>
+            Nearly 4,000 entries with tappable Scripture references. Tap a name or place
+            in the reader and choose Dictionary to jump straight to its entry.
+          </p>
+        </div>
+        <figure class="screenshot feature-shot" data-full="images/dictionary.png">
+          <img src="images/thumbs/dictionary.png" alt="Easton's Bible Dictionary entry" loading="lazy" />
+        </figure>
+      </div>
+      <div class="feature-cell">
+        <div class="feature-text">
+          <span class="feature-icon">🗂️</span>
+          <h3>Library &amp; My Notes</h3>
+          <p>
+            Everything you browse lives in one place: the Bible, reading plans, hymns,
+            commentary, the dictionary and your notes. Export your notes, or copy them
+            with citations.
+          </p>
+        </div>
+        <figure class="screenshot feature-shot" data-full="images/notes.png">
+          <img src="images/thumbs/notes.png" alt="My Notes in the Library" loading="lazy" />
+        </figure>
+      </div>
+    </div>
+
+    <div class="feature-group-label">People, places &amp; time</div>
     <div class="feature-row-pair">
       <div class="feature-cell">
         <div class="feature-text">
           <span class="feature-icon">🗺️</span>
           <h3>Biblical Atlas</h3>
           <p>
-            An interactive offline map of the Holy Land with ~700 geocoded biblical
-            places — plus Paul's four missionary journeys as color-coded overlays. Tap a
-            place name in the reader to jump straight to it on the map.
+            An offline map of the Holy Land with hundreds of biblical places. Press Play
+            on one of Paul's four journeys to follow it leg by leg, with a note for each
+            stop. Tap a place name in the reader to find it on the map.
           </p>
         </div>
         <figure class="screenshot feature-shot" data-full="images/atlas.png">
-          <img src="images/thumbs/atlas.png" alt="Interactive Holy-Land atlas with biblical places" loading="lazy" />
+          <img src="images/thumbs/atlas.png" alt="Paul's second journey playing on the atlas" loading="lazy" />
         </figure>
       </div>
       <div class="feature-cell">
@@ -617,27 +701,59 @@
           <span class="feature-icon">🌳</span>
           <h3>Genealogy</h3>
           <p>
-            Explore the biblical family tree from Adam to Jesus, with ~3,500 named
-            individuals — filterable by the line of Jesus, the twelve tribes, or the
-            apostles. Tap a name in the text to see their entry, or "find in text" every
-            verse they appear in.
+            The biblical family tree from Adam to Jesus, with about 3,000 people,
+            filterable by the line of Jesus, the twelve tribes or the apostles. People
+            who share a name are told apart, and a name in the text opens their entry.
           </p>
         </div>
         <figure class="screenshot feature-shot" data-full="images/genealogy.png">
-          <img src="images/thumbs/genealogy.png" alt="Biblical family tree centered on Noah" loading="lazy" />
+          <img src="images/thumbs/genealogy.png" alt="Family tree centered on David" loading="lazy" />
         </figure>
       </div>
+      <div class="feature-cell">
+        <div class="feature-text">
+          <span class="feature-icon">🕰️</span>
+          <h3>Timeline</h3>
+          <p>
+            Lanes for patriarchs, kings of Judah and Israel, prophets, foreign powers and
+            events across the biblical eras, with approximate years along the top. Tap
+            anyone to see their dates, a short bio and everyone alive at the same time.
+          </p>
+        </div>
+        <figure class="screenshot feature-shot" data-full="images/timeline.png">
+          <img src="images/thumbs/timeline.png" alt="Timeline with David and his contemporaries" loading="lazy" />
+        </figure>
+      </div>
+      <div class="feature-cell">
+        <div class="feature-text">
+          <span class="feature-icon">✝️</span>
+          <h3>Jesus &amp; the Early Church</h3>
+          <p>
+            Lanes for Jesus and the apostles and for the early church carry the timeline
+            through the New Testament. Move between a person's timeline bar, family tree
+            and dictionary entry in a tap.
+          </p>
+        </div>
+        <figure class="screenshot feature-shot" data-full="images/timeline-nt.png">
+          <img src="images/thumbs/timeline-nt.png" alt="Timeline lanes for Jesus and the apostles" loading="lazy" />
+        </figure>
+      </div>
+    </div>
+
+    <div class="feature-group-label">Every day</div>
+    <div class="feature-row-pair">
       <div class="feature-cell">
         <div class="feature-text">
           <span class="feature-icon">📅</span>
           <h3>Reading Plans</h3>
           <p>
-            Date-based reading schedules with checkbox progress tracking saved on your
-            device. Follow a plan at your own pace — your progress is always remembered locally.
+            Seven built-in plans, from a year through the Bible to Bible stories for kids,
+            or make your own. Plans pick up where you left off, and you can set the day
+            you're on, restart or stop.
           </p>
         </div>
         <figure class="screenshot feature-shot" data-full="images/plans.png">
-          <img src="images/thumbs/plans.png" alt="Reading plan with checkbox progress tracking" loading="lazy" />
+          <img src="images/thumbs/plans.png" alt="Reading plan in progress" loading="lazy" />
         </figure>
       </div>
       <div class="feature-cell">
@@ -652,6 +768,28 @@
         <figure class="screenshot feature-shot" data-full="images/reminder.png">
           <img src="images/thumbs/reminder.png" alt="Daily 'Read your bible!' reminder notification" loading="lazy" />
         </figure>
+      </div>
+      <div class="feature-cell">
+        <div class="feature-text feature-card">
+          <span class="feature-icon">💻</span>
+          <h3>On Your Computer Too</h3>
+          <p>
+            BUB runs on macOS and Windows as well as Android (downloads above). On a
+            keyboard, the arrow keys turn chapters and <strong>/</strong> opens search,
+            and every screen has its own link you can bookmark.
+          </p>
+        </div>
+      </div>
+      <div class="feature-cell">
+        <div class="feature-text feature-card">
+          <span class="feature-icon">🌗</span>
+          <h3>Easy on the Eyes</h3>
+          <p>
+            Dark, light, sepia and Auto themes. Text size applies across the reader,
+            family tree, timeline, hymns and commentary, and verse numbers can be
+            hidden for plain reading.
+          </p>
+        </div>
       </div>
     </div>
   </div>
@@ -739,18 +877,23 @@
   <div class="sources-grid">
     <div class="source-card">
       <div class="tag">Bible Translations</div>
-      <h4>Berean Standard Bible &amp; KJV</h4>
-      <p>The <strong style="color:var(--text)">Berean Standard Bible</strong> is the default translation — a modern, readable English Bible dedicated to the public domain in 2023. Every BSB word is aligned to its Hebrew or Greek Strong's number, so tapping any word shows the original language definition instantly. The <strong style="color:var(--text)">King James Version</strong> (1611) is also included and switchable at any time.</p>
+      <h4>Six public-domain translations</h4>
+      <p>The <strong style="color:var(--text)">Berean Standard Bible</strong> is the default — a modern, readable English Bible dedicated to the public domain in 2023, with every word aligned to its Hebrew or Greek Strong's number. Also included: the <strong style="color:var(--text)">King James Version</strong> (1611), the <strong style="color:var(--text)">World English Bible</strong> (with word-level interlinear), the <strong style="color:var(--text)">American Standard Version</strong> (1901), <strong style="color:var(--text)">Young's Literal Translation</strong> and the <strong style="color:var(--text)">Darby Translation</strong>.</p>
     </div>
     <div class="source-card">
       <div class="tag">Commentary</div>
       <h4>200+ Church Fathers &amp; Reformers</h4>
-      <p>62,000+ entries from Augustine, Calvin, Luther, Matthew Henry, Spurgeon, Ryle, and many more.</p>
+      <p>62,000+ entries from Augustine, Chrysostom, Calvin, Luther, Spurgeon, Ryle and many more, plus Matthew Henry's Concise Commentary on the whole Bible and Spurgeon's Treasury of David on all 150 Psalms.</p>
     </div>
     <div class="source-card">
       <div class="tag">Original Languages</div>
-      <h4>Strong's Hebrew &amp; Greek Lexicons</h4>
-      <p>8,674 Hebrew + 5,624 Greek entries with definitions, etymology, and KJV usage. James Strong, 1890.</p>
+      <h4>Strong's Lexicons &amp; Morphology</h4>
+      <p>8,674 Hebrew + 5,624 Greek Strong's entries (James Strong, 1890), with word parsing from the Open Scriptures Hebrew Bible and STEPBible's Tyndale House Greek data (CC BY 4.0).</p>
+    </div>
+    <div class="source-card">
+      <div class="tag">Dictionary</div>
+      <h4>Easton's Bible Dictionary</h4>
+      <p>The full 1897 dictionary, about 3,960 entries, public domain.</p>
     </div>
     <div class="source-card">
       <div class="tag">Cross-References</div>
@@ -760,12 +903,17 @@
     <div class="source-card">
       <div class="tag">Geography</div>
       <h4>~700 Geocoded Biblical Places</h4>
-      <p>From OpenBible.info (CC BY 4.0). Every major city, mountain, river, and region — plotted on an interactive map.</p>
+      <p>From OpenBible.info (CC BY 4.0), drawn on a map built from open elevation data (USGS, NOAA, EU-DEM) and Natural Earth.</p>
     </div>
     <div class="source-card">
       <div class="tag">Genealogy</div>
-      <h4>~3,500 Biblical People</h4>
+      <h4>~3,000 Biblical People</h4>
       <p>From the Theographic Bible Metadata project (CC BY-SA 4.0). Family relationships from Adam to Jesus and beyond.</p>
+    </div>
+    <div class="source-card">
+      <div class="tag">Timeline</div>
+      <h4>Dated people &amp; events</h4>
+      <p>Regnal dates for the divided kingdom after Thiele, earlier dates after Ussher, each marked as traditional (≈) or disputed (?) where scholars differ.</p>
     </div>
     <div class="source-card">
       <div class="tag">Hymns</div>
