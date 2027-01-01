@@ -1,0 +1,838 @@
+{
+  "schemaVersion": 1,
+  "journeys": [
+    {
+      "id": "journey1",
+      "name": "First Journey",
+      "colorToken": "journey1",
+      "yearRange": "c. 46–48 AD",
+      "order": 1,
+      "legs": [
+        {
+          "id": "j1-l01",
+          "order": 1,
+          "from": "Antioch (Syria)",
+          "to": "Seleucia",
+          "mode": "land",
+          "waypoints": [
+            [36.16, 36.20],
+            [35.95, 36.16],
+            [35.92, 36.12]
+          ],
+          "dates": "c. 46 AD",
+          "refs": ["Acts 13:1", "Acts 13:2", "Acts 13:3"],
+          "blurb": "After fasting and prayer, the church at Antioch sends out Barnabas and Saul, who go down to the port of Seleucia. About AD 46. Acts 13:1–4."
+        },
+        {
+          "id": "j1-l02",
+          "order": 2,
+          "from": "Seleucia",
+          "to": "Salamis (Cyprus)",
+          "mode": "sea",
+          "waypoints": [
+            [35.92, 36.12],
+            [35.50, 35.75],
+            [35.00, 35.40],
+            [34.40, 35.18],
+            [33.92, 35.14]
+          ],
+          "dates": "c. 46 AD",
+          "refs": ["Acts 13:4"],
+          "blurb": "They sail from Seleucia to Cyprus and land at Salamis, with John Mark as their helper. About AD 46. Acts 13:4–5."
+        },
+        {
+          "id": "j1-l03",
+          "order": 3,
+          "from": "Salamis",
+          "to": "Paphos",
+          "mode": "land",
+          "waypoints": [
+            [33.92, 35.14],
+            [33.50, 35.05],
+            [33.00, 34.90],
+            [32.42, 34.76]
+          ],
+          "dates": "c. 46 AD",
+          "refs": ["Acts 13:5", "Acts 13:6"],
+          "blurb": "They preach in the synagogues of Salamis, then cross the island to Paphos, where the proconsul Sergius Paulus believes. About AD 46. Acts 13:5–12."
+        },
+        {
+          "id": "j1-l04",
+          "order": 4,
+          "from": "Paphos",
+          "to": "Perga",
+          "mode": "sea",
+          "waypoints": [
+            [32.42, 34.76],
+            [31.80, 35.10],
+            [31.20, 35.60],
+            [30.95, 36.50],
+            [30.85, 36.96]
+          ],
+          "dates": "c. 46 AD",
+          "refs": ["Acts 13:13"],
+          "blurb": "Paul and his companions sail from Paphos to Perga in Pamphylia; John Mark leaves them and returns to Jerusalem. About AD 46. Acts 13:13."
+        },
+        {
+          "id": "j1-l05",
+          "order": 5,
+          "from": "Perga",
+          "to": "Antioch (Pisidia)",
+          "mode": "land",
+          "waypoints": [
+            [30.85, 36.96],
+            [30.88, 37.30],
+            [30.88, 37.65],
+            [30.87, 37.95],
+            [30.87, 38.30]
+          ],
+          "dates": "c. 46 AD",
+          "refs": ["Acts 13:14"],
+          "blurb": "From Perga they go inland to Antioch in Pisidia, where Paul preaches in the synagogue on the Sabbath. About AD 46. Acts 13:14–50."
+        },
+        {
+          "id": "j1-l06",
+          "order": 6,
+          "from": "Antioch (Pisidia)",
+          "to": "Iconium",
+          "mode": "land",
+          "waypoints": [
+            [30.87, 38.30],
+            [31.40, 38.15],
+            [31.90, 38.00],
+            [32.48, 37.87]
+          ],
+          "dates": "c. 47 AD",
+          "refs": ["Acts 13:51", "Acts 14:1"],
+          "blurb": "Driven out of Antioch, they shake the dust off their feet and go to Iconium, where many Jews and Greeks believe. About AD 47. Acts 13:50–14:4."
+        },
+        {
+          "id": "j1-l07",
+          "order": 7,
+          "from": "Iconium",
+          "to": "Lystra",
+          "mode": "land",
+          "waypoints": [
+            [32.48, 37.87],
+            [32.50, 37.72],
+            [32.49, 37.58]
+          ],
+          "dates": "c. 47 AD",
+          "refs": ["Acts 14:6", "Acts 14:8"],
+          "blurb": "Learning of a plot to stone them, they flee to Lystra, where Paul heals a man lame from birth. About AD 47. Acts 14:5–10."
+        },
+        {
+          "id": "j1-l08",
+          "order": 8,
+          "from": "Lystra",
+          "to": "Derbe",
+          "mode": "land",
+          "waypoints": [
+            [32.49, 37.58],
+            [32.80, 37.50],
+            [33.10, 37.42],
+            [33.35, 37.35]
+          ],
+          "dates": "c. 47–48 AD",
+          "refs": ["Acts 14:20", "Acts 14:21"],
+          "blurb": "Paul is stoned at Lystra and left for dead, but he gets up and leaves with Barnabas for Derbe, where many become disciples. About AD 47–48. Acts 14:19–21."
+        },
+        {
+          "id": "j1-l09",
+          "order": 9,
+          "from": "Derbe",
+          "to": "Lystra",
+          "mode": "land",
+          "waypoints": [
+            [33.35, 37.35],
+            [33.10, 37.42],
+            [32.80, 37.50],
+            [32.49, 37.58]
+          ],
+          "dates": "c. 48 AD",
+          "refs": ["Acts 14:21"],
+          "blurb": "They turn back to Lystra, strengthening the disciples and urging them to remain true to the faith. About AD 48. Acts 14:21–22."
+        },
+        {
+          "id": "j1-l10",
+          "order": 10,
+          "from": "Lystra",
+          "to": "Iconium",
+          "mode": "land",
+          "waypoints": [
+            [32.49, 37.58],
+            [32.49, 37.72],
+            [32.48, 37.87]
+          ],
+          "dates": "c. 48 AD",
+          "refs": ["Acts 14:21"],
+          "blurb": "They return to Iconium, encouraging the believers to continue in the faith. About AD 48. Acts 14:21–22."
+        },
+        {
+          "id": "j1-l11",
+          "order": 11,
+          "from": "Iconium",
+          "to": "Antioch (Pisidia)",
+          "mode": "land",
+          "waypoints": [
+            [32.48, 37.87],
+            [31.90, 38.00],
+            [31.40, 38.15],
+            [30.87, 38.30]
+          ],
+          "dates": "c. 48 AD",
+          "refs": ["Acts 14:21"],
+          "blurb": "Back in Antioch of Pisidia, they appoint elders in each church with prayer and fasting. About AD 48. Acts 14:21–23."
+        },
+        {
+          "id": "j1-l12",
+          "order": 12,
+          "from": "Antioch (Pisidia)",
+          "to": "Perga",
+          "mode": "land",
+          "waypoints": [
+            [30.87, 38.30],
+            [30.87, 37.95],
+            [30.88, 37.65],
+            [30.88, 37.30],
+            [30.85, 36.96]
+          ],
+          "dates": "c. 48 AD",
+          "refs": ["Acts 14:24", "Acts 14:25"],
+          "blurb": "Passing through Pisidia into Pamphylia, they preach the word in Perga. About AD 48. Acts 14:24–25."
+        },
+        {
+          "id": "j1-l13",
+          "order": 13,
+          "from": "Perga",
+          "to": "Attalia",
+          "mode": "land",
+          "waypoints": [
+            [30.85, 36.96],
+            [30.72, 36.87]
+          ],
+          "dates": "c. 48 AD",
+          "refs": ["Acts 14:25"],
+          "blurb": "They go down to the harbor town of Attalia. About AD 48. Acts 14:25."
+        },
+        {
+          "id": "j1-l14",
+          "order": 14,
+          "from": "Attalia",
+          "to": "Antioch (Syria)",
+          "mode": "sea",
+          "waypoints": [
+            [30.72, 36.87],
+            [31.50, 36.60],
+            [32.50, 36.30],
+            [33.80, 36.25],
+            [35.15, 36.18],
+            [36.16, 36.20]
+          ],
+          "dates": "c. 48 AD",
+          "refs": ["Acts 14:26"],
+          "blurb": "They sail home to Antioch and report how God opened a door of faith to the Gentiles. About AD 48. Acts 14:26–28."
+        }
+      ]
+    },
+    {
+      "id": "journey2",
+      "name": "Second Journey",
+      "colorToken": "journey2",
+      "yearRange": "c. 49–51 AD",
+      "order": 2,
+      "legs": [
+        {
+          "id": "j2-l01",
+          "order": 1,
+          "from": "Antioch (Syria)",
+          "to": "Tarsus",
+          "mode": "land",
+          "waypoints": [
+            [36.16, 36.20],
+            [36.00, 36.50],
+            [35.82, 36.78],
+            [35.32, 36.95],
+            [34.90, 37.00]
+          ],
+          "dates": "c. 49 AD",
+          "refs": ["Acts 15:40", "Acts 15:41"],
+          "blurb": "After parting from Barnabas, Paul sets out with Silas through Syria and Cilicia, strengthening the churches. About AD 49. Acts 15:36–41."
+        },
+        {
+          "id": "j2-l02",
+          "order": 2,
+          "from": "Tarsus",
+          "to": "Derbe",
+          "mode": "land",
+          "waypoints": [
+            [34.90, 37.00],
+            [34.50, 37.10],
+            [34.00, 37.20],
+            [33.35, 37.35]
+          ],
+          "dates": "c. 49 AD",
+          "refs": ["Acts 16:1"],
+          "blurb": "Crossing from Cilicia, Paul and Silas reach Derbe. About AD 49. Acts 16:1."
+        },
+        {
+          "id": "j2-l03",
+          "order": 3,
+          "from": "Derbe",
+          "to": "Lystra",
+          "mode": "land",
+          "waypoints": [
+            [33.35, 37.35],
+            [33.10, 37.42],
+            [32.80, 37.50],
+            [32.49, 37.58]
+          ],
+          "dates": "c. 49 AD",
+          "refs": ["Acts 16:1"],
+          "blurb": "At Lystra Paul meets Timothy, a disciple well spoken of by the believers, and takes him along. About AD 49. Acts 16:1–3."
+        },
+        {
+          "id": "j2-l04",
+          "order": 4,
+          "from": "Lystra",
+          "to": "Iconium",
+          "mode": "land",
+          "waypoints": [
+            [32.49, 37.58],
+            [32.49, 37.72],
+            [32.48, 37.87]
+          ],
+          "dates": "c. 49 AD",
+          "refs": ["Acts 16:2", "Acts 16:6"],
+          "blurb": "They deliver the decisions of the Jerusalem council to the churches, which grow in faith and number daily. About AD 49. Acts 16:2–5."
+        },
+        {
+          "id": "j2-l05",
+          "order": 5,
+          "from": "Iconium",
+          "to": "Troas",
+          "mode": "land",
+          "waypoints": [
+            [32.48, 37.87],
+            [31.80, 38.20],
+            [30.80, 38.50],
+            [29.70, 38.80],
+            [28.50, 39.20],
+            [27.50, 39.50],
+            [26.50, 39.65],
+            [26.17, 39.75]
+          ],
+          "dates": "c. 49–50 AD",
+          "refs": ["Acts 16:6", "Acts 16:7", "Acts 16:8"],
+          "blurb": "Kept by the Holy Spirit from preaching in Asia and from entering Bithynia, they pass by Mysia and come down to Troas. About AD 49–50. Acts 16:6–8."
+        },
+        {
+          "id": "j2-l06",
+          "order": 6,
+          "from": "Troas",
+          "to": "Neapolis",
+          "mode": "sea",
+          "waypoints": [
+            [26.17, 39.75],
+            [25.80, 40.10],
+            [25.20, 40.50],
+            [24.80, 40.72],
+            [24.33, 40.85]
+          ],
+          "dates": "c. 50 AD",
+          "refs": ["Acts 16:11"],
+          "blurb": "After Paul sees a vision of a man of Macedonia asking for help, they sail by way of Samothrace to Neapolis. About AD 50. Acts 16:9–11."
+        },
+        {
+          "id": "j2-l07",
+          "order": 7,
+          "from": "Neapolis",
+          "to": "Philippi",
+          "mode": "land",
+          "waypoints": [
+            [24.33, 40.85],
+            [24.28, 41.01]
+          ],
+          "dates": "c. 50 AD",
+          "refs": ["Acts 16:12"],
+          "blurb": "At Philippi Lydia is baptized; Paul and Silas are beaten and jailed, and the jailer and his household believe. About AD 50. Acts 16:12–40."
+        },
+        {
+          "id": "j2-l08",
+          "order": 8,
+          "from": "Philippi",
+          "to": "Thessalonica",
+          "mode": "land",
+          "waypoints": [
+            [24.28, 41.01],
+            [23.90, 40.95],
+            [23.50, 40.80],
+            [23.00, 40.70],
+            [22.94, 40.64]
+          ],
+          "dates": "c. 50 AD",
+          "refs": ["Acts 17:1"],
+          "blurb": "Passing through Amphipolis and Apollonia, they reach Thessalonica, where Paul reasons in the synagogue for three Sabbaths. About AD 50. Acts 17:1–9."
+        },
+        {
+          "id": "j2-l09",
+          "order": 9,
+          "from": "Thessalonica",
+          "to": "Berea",
+          "mode": "land",
+          "waypoints": [
+            [22.94, 40.64],
+            [22.60, 40.58],
+            [22.20, 40.52]
+          ],
+          "dates": "c. 50 AD",
+          "refs": ["Acts 17:10"],
+          "blurb": "Sent away by night to Berea, they find Jews who receive the word eagerly and examine the Scriptures every day. About AD 50. Acts 17:10–12."
+        },
+        {
+          "id": "j2-l10",
+          "order": 10,
+          "from": "Berea",
+          "to": "Athens",
+          "mode": "sea",
+          "waypoints": [
+            [22.20, 40.52],
+            [23.00, 40.10],
+            [23.50, 39.50],
+            [23.50, 38.50],
+            [23.72, 37.97]
+          ],
+          "dates": "c. 50 AD",
+          "refs": ["Acts 17:14", "Acts 17:15"],
+          "blurb": "When opponents come from Thessalonica, the believers send Paul to the coast, and he is brought to Athens. About AD 50. Acts 17:13–15."
+        },
+        {
+          "id": "j2-l11",
+          "order": 11,
+          "from": "Athens",
+          "to": "Corinth",
+          "mode": "land",
+          "waypoints": [
+            [23.72, 37.97],
+            [23.50, 37.95],
+            [23.20, 37.93],
+            [22.88, 37.91]
+          ],
+          "dates": "c. 50–51 AD",
+          "refs": ["Acts 18:1"],
+          "blurb": "After speaking at the Areopagus in Athens, Paul goes to Corinth, works with Aquila and Priscilla, and stays a year and a half. About AD 50–51. Acts 17:16–18:11."
+        },
+        {
+          "id": "j2-l12",
+          "order": 12,
+          "from": "Corinth",
+          "to": "Cenchreae",
+          "mode": "land",
+          "waypoints": [
+            [22.88, 37.91],
+            [22.90, 37.89],
+            [22.98, 37.89]
+          ],
+          "dates": "c. 51 AD",
+          "refs": ["Acts 18:18"],
+          "blurb": "Paul leaves Corinth with Priscilla and Aquila; at Cenchreae he has his hair cut because of a vow. About AD 51. Acts 18:18."
+        },
+        {
+          "id": "j2-l13",
+          "order": 13,
+          "from": "Cenchreae",
+          "to": "Ephesus",
+          "mode": "sea",
+          "waypoints": [
+            [22.98, 37.89],
+            [23.60, 37.70],
+            [24.50, 37.60],
+            [25.50, 37.70],
+            [26.50, 37.80],
+            [27.34, 37.94]
+          ],
+          "dates": "c. 51 AD",
+          "refs": ["Acts 18:19"],
+          "blurb": "They sail to Ephesus, where Paul reasons in the synagogue and leaves Priscilla and Aquila. About AD 51. Acts 18:19–21."
+        },
+        {
+          "id": "j2-l14",
+          "order": 14,
+          "from": "Ephesus",
+          "to": "Caesarea",
+          "mode": "sea",
+          "waypoints": [
+            [27.34, 37.94],
+            [28.00, 37.50],
+            [28.80, 36.80],
+            [30.00, 35.80],
+            [31.50, 34.50],
+            [32.80, 33.50],
+            [34.00, 32.80],
+            [34.90, 32.50]
+          ],
+          "dates": "c. 51 AD",
+          "refs": ["Acts 18:21", "Acts 18:22"],
+          "blurb": "Promising to return if God wills, Paul sails from Ephesus and lands at Caesarea. About AD 51. Acts 18:21–22."
+        },
+        {
+          "id": "j2-l15",
+          "order": 15,
+          "from": "Caesarea",
+          "to": "Antioch (Syria)",
+          "mode": "land",
+          "waypoints": [
+            [34.90, 32.50],
+            [35.20, 33.00],
+            [35.40, 33.50],
+            [35.60, 34.00],
+            [35.90, 34.50],
+            [36.10, 35.00],
+            [36.16, 36.20]
+          ],
+          "dates": "c. 51 AD",
+          "refs": ["Acts 18:22"],
+          "blurb": "After greeting the church, Paul goes down to Antioch and spends some time there. About AD 51. Acts 18:22–23."
+        }
+      ]
+    },
+    {
+      "id": "journey3",
+      "name": "Third Journey",
+      "colorToken": "journey3",
+      "yearRange": "c. 53–58 AD",
+      "order": 3,
+      "legs": [
+        {
+          "id": "j3-l01",
+          "order": 1,
+          "from": "Antioch (Syria)",
+          "to": "Galatia / Phrygia",
+          "mode": "land",
+          "waypoints": [
+            [36.16, 36.20],
+            [35.82, 36.78],
+            [35.00, 37.00],
+            [34.00, 37.20],
+            [33.35, 37.35],
+            [32.86, 38.00]
+          ],
+          "dates": "c. 53 AD",
+          "refs": ["Acts 18:23"],
+          "blurb": "Paul sets out again, traveling from place to place through Galatia and Phrygia, strengthening all the disciples. About AD 53. Acts 18:23."
+        },
+        {
+          "id": "j3-l02",
+          "order": 2,
+          "from": "Galatia / Phrygia",
+          "to": "Ephesus",
+          "mode": "land",
+          "waypoints": [
+            [32.86, 38.00],
+            [31.50, 38.20],
+            [30.20, 38.10],
+            [29.00, 38.00],
+            [28.00, 37.98],
+            [27.34, 37.94]
+          ],
+          "dates": "c. 53–54 AD",
+          "refs": ["Acts 19:1"],
+          "blurb": "Passing through the interior, Paul reaches Ephesus and teaches there for more than two years, daily in the hall of Tyrannus. About AD 53–54. Acts 19:1–10."
+        },
+        {
+          "id": "j3-l03",
+          "order": 3,
+          "from": "Ephesus",
+          "to": "Macedonia",
+          "mode": "sea",
+          "waypoints": [
+            [27.34, 37.94],
+            [26.50, 38.20],
+            [25.50, 38.50],
+            [24.50, 39.00],
+            [23.50, 39.50],
+            [22.94, 40.64]
+          ],
+          "dates": "c. 57 AD",
+          "refs": ["Acts 19:21", "Acts 20:1"],
+          "blurb": "After the uproar in Ephesus, Paul encourages the disciples, says farewell, and leaves for Macedonia. About AD 57. Acts 19:21–20:1."
+        },
+        {
+          "id": "j3-l04",
+          "order": 4,
+          "from": "Macedonia",
+          "to": "Greece (Corinth)",
+          "mode": "land",
+          "waypoints": [
+            [22.94, 40.64],
+            [22.60, 40.10],
+            [22.50, 39.50],
+            [22.60, 39.00],
+            [22.80, 38.50],
+            [22.88, 37.91]
+          ],
+          "dates": "c. 57 AD",
+          "refs": ["Acts 20:2"],
+          "blurb": "He travels through Macedonia encouraging the believers, then comes to Greece and stays three months. About AD 57. Acts 20:1–3."
+        },
+        {
+          "id": "j3-l05",
+          "order": 5,
+          "from": "Greece (Corinth)",
+          "to": "Philippi",
+          "mode": "land",
+          "waypoints": [
+            [22.88, 37.91],
+            [22.80, 38.50],
+            [22.60, 39.00],
+            [22.50, 39.50],
+            [22.60, 40.10],
+            [22.94, 40.64],
+            [23.50, 40.80],
+            [24.28, 41.01]
+          ],
+          "dates": "c. 57–58 AD",
+          "refs": ["Acts 20:3", "Acts 20:6"],
+          "blurb": "Because of a plot against him as he is about to sail for Syria, Paul decides to go back through Macedonia. About AD 57–58. Acts 20:3–6."
+        },
+        {
+          "id": "j3-l06",
+          "order": 6,
+          "from": "Philippi",
+          "to": "Troas",
+          "mode": "sea",
+          "waypoints": [
+            [24.28, 41.01],
+            [24.55, 40.55],
+            [25.20, 40.30],
+            [25.80, 39.90],
+            [26.17, 39.75]
+          ],
+          "dates": "c. 58 AD",
+          "refs": ["Acts 20:6"],
+          "blurb": "After the Feast of Unleavened Bread they sail from Philippi to Troas, where Eutychus falls from a window and is restored to life. About AD 58. Acts 20:6–12."
+        },
+        {
+          "id": "j3-l07",
+          "order": 7,
+          "from": "Troas",
+          "to": "Miletus",
+          "mode": "sea",
+          "waypoints": [
+            [26.17, 39.75],
+            [26.50, 39.50],
+            [26.70, 39.00],
+            [26.80, 38.60],
+            [27.00, 38.20],
+            [27.28, 37.30]
+          ],
+          "dates": "c. 58 AD",
+          "refs": ["Acts 20:13", "Acts 20:14", "Acts 20:15"],
+          "blurb": "By way of Assos, Mitylene, Chios and Samos they reach Miletus, where Paul says farewell to the Ephesian elders. About AD 58. Acts 20:13–38."
+        },
+        {
+          "id": "j3-l08",
+          "order": 8,
+          "from": "Miletus",
+          "to": "Tyre",
+          "mode": "sea",
+          "waypoints": [
+            [27.28, 37.30],
+            [27.25, 36.89],
+            [28.23, 36.44],
+            [29.32, 36.26],
+            [30.50, 35.60],
+            [31.50, 34.50],
+            [32.80, 33.60],
+            [34.00, 33.40],
+            [35.20, 33.27]
+          ],
+          "dates": "c. 58 AD",
+          "refs": ["Acts 21:1", "Acts 21:2", "Acts 21:3"],
+          "blurb": "By way of Cos, Rhodes and Patara they sail past Cyprus to Tyre and stay seven days with the disciples there. About AD 58. Acts 21:1–6."
+        },
+        {
+          "id": "j3-l09",
+          "order": 9,
+          "from": "Tyre",
+          "to": "Caesarea",
+          "mode": "sea",
+          "waypoints": [
+            [35.20, 33.27],
+            [35.08, 32.93],
+            [35.00, 32.80],
+            [34.90, 32.50]
+          ],
+          "dates": "c. 58 AD",
+          "refs": ["Acts 21:7", "Acts 21:8"],
+          "blurb": "Via Ptolemais they come to Caesarea and stay with Philip the evangelist; the prophet Agabus warns that Paul will be bound in Jerusalem. About AD 58. Acts 21:7–14."
+        },
+        {
+          "id": "j3-l10",
+          "order": 10,
+          "from": "Caesarea",
+          "to": "Jerusalem",
+          "mode": "land",
+          "waypoints": [
+            [34.90, 32.50],
+            [35.00, 32.10],
+            [35.10, 31.90],
+            [35.23, 31.78]
+          ],
+          "dates": "c. 58 AD",
+          "refs": ["Acts 21:15", "Acts 21:17"],
+          "blurb": "Paul goes up to Jerusalem, where the brothers receive him warmly. About AD 58. Acts 21:15–17."
+        }
+      ]
+    },
+    {
+      "id": "journey4",
+      "name": "Voyage to Rome",
+      "colorToken": "journey4",
+      "yearRange": "c. 60–62 AD",
+      "order": 4,
+      "legs": [
+        {
+          "id": "j4-l01",
+          "order": 1,
+          "from": "Caesarea",
+          "to": "Sidon",
+          "mode": "sea",
+          "waypoints": [
+            [34.90, 32.50],
+            [35.00, 32.80],
+            [35.20, 33.20],
+            [35.37, 33.56]
+          ],
+          "dates": "c. 60 AD",
+          "refs": ["Acts 27:3"],
+          "blurb": "Paul sails for Rome as a prisoner in the care of Julius, a centurion, who lets him visit friends at Sidon. About AD 60. Acts 27:1–3."
+        },
+        {
+          "id": "j4-l02",
+          "order": 2,
+          "from": "Sidon",
+          "to": "Myra",
+          "mode": "sea",
+          "waypoints": [
+            [35.37, 33.56],
+            [35.80, 34.20],
+            [36.00, 34.80],
+            [35.50, 35.40],
+            [34.80, 35.70],
+            [33.80, 36.00],
+            [32.50, 36.20],
+            [31.50, 36.30],
+            [30.50, 36.30],
+            [29.98, 36.27]
+          ],
+          "dates": "c. 60 AD",
+          "refs": ["Acts 27:5"],
+          "blurb": "Sailing under the lee of Cyprus against contrary winds, they reach Myra in Lycia and board an Alexandrian ship bound for Italy. About AD 60. Acts 27:4–6."
+        },
+        {
+          "id": "j4-l03",
+          "order": 3,
+          "from": "Myra",
+          "to": "Fair Havens (Crete)",
+          "mode": "sea",
+          "waypoints": [
+            [29.98, 36.27],
+            [29.00, 36.10],
+            [27.38, 36.40],
+            [26.50, 35.80],
+            [25.80, 35.30],
+            [25.20, 35.00],
+            [24.79, 34.92]
+          ],
+          "dates": "c. 60 AD",
+          "refs": ["Acts 27:7", "Acts 27:8"],
+          "blurb": "After slow going past Cnidus, they sail under the lee of Crete and come with difficulty to Fair Havens. About AD 60. Acts 27:7–8."
+        },
+        {
+          "id": "j4-l04",
+          "order": 4,
+          "from": "Fair Havens",
+          "to": "Malta (shipwreck)",
+          "mode": "sea",
+          "waypoints": [
+            [24.79, 34.92],
+            [23.00, 35.00],
+            [21.00, 35.20],
+            [18.50, 35.50],
+            [16.50, 35.70],
+            [14.51, 35.90]
+          ],
+          "dates": "c. 60 AD",
+          "refs": ["Acts 27:14", "Acts 27:27", "Acts 28:1"],
+          "blurb": "Against Paul's advice they sail on; a violent northeaster drives the ship for fourteen days until it runs aground and all reach Malta safely. About AD 60. Acts 27:9–28:1."
+        },
+        {
+          "id": "j4-l05",
+          "order": 5,
+          "from": "Malta",
+          "to": "Syracuse",
+          "mode": "sea",
+          "waypoints": [
+            [14.51, 35.90],
+            [14.80, 36.30],
+            [15.28, 37.07]
+          ],
+          "dates": "c. 61 AD",
+          "refs": ["Acts 28:12"],
+          "blurb": "After three months on Malta they sail on an Alexandrian ship and put in at Syracuse for three days. About AD 61. Acts 28:11–12."
+        },
+        {
+          "id": "j4-l06",
+          "order": 6,
+          "from": "Syracuse",
+          "to": "Rhegium",
+          "mode": "sea",
+          "waypoints": [
+            [15.28, 37.07],
+            [15.50, 37.50],
+            [15.65, 38.11]
+          ],
+          "dates": "c. 61 AD",
+          "refs": ["Acts 28:13"],
+          "blurb": "From Syracuse they sail on and arrive at Rhegium. About AD 61. Acts 28:13."
+        },
+        {
+          "id": "j4-l07",
+          "order": 7,
+          "from": "Rhegium",
+          "to": "Puteoli",
+          "mode": "sea",
+          "waypoints": [
+            [15.65, 38.11],
+            [15.20, 38.60],
+            [14.80, 39.20],
+            [14.50, 39.80],
+            [14.12, 40.83]
+          ],
+          "dates": "c. 61 AD",
+          "refs": ["Acts 28:13"],
+          "blurb": "A south wind brings them to Puteoli in two days, where they find believers and stay a week. About AD 61. Acts 28:13–14."
+        },
+        {
+          "id": "j4-l08",
+          "order": 8,
+          "from": "Puteoli",
+          "to": "Rome",
+          "mode": "land",
+          "waypoints": [
+            [14.12, 40.83],
+            [14.00, 41.00],
+            [13.80, 41.20],
+            [13.50, 41.50],
+            [13.00, 41.70],
+            [12.49, 41.89]
+          ],
+          "dates": "c. 61 AD",
+          "refs": ["Acts 28:14", "Acts 28:16"],
+          "blurb": "Believers meet Paul at the Forum of Appius and Three Taverns; in Rome he lives under guard and preaches for two years. About AD 61. Acts 28:14–31."
+        }
+      ]
+    }
+  ]
+}
