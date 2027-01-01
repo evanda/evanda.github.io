@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Through the Bible in a Year",
+    "total_days": 365
+  },
+  {
+    "id": 2,
+    "name": "New Testament in 90 Days",
+    "total_days": 90
+  },
+  {
+    "id": 3,
+    "name": "Psalms & Proverbs (30 Days)",
+    "total_days": 30
+  },
+  {
+    "id": 4,
+    "name": "Gospel of John — 21 Days",
+    "total_days": 21
+  },
+  {
+    "id": 5,
+    "name": "Romans — 16 Days",
+    "total_days": 16
+  },
+  {
+    "id": 6,
+    "name": "Gospels in 30 Days",
+    "total_days": 30
+  },
+  {
+    "id": 7,
+    "name": "Bible Stories for Kids",
+    "total_days": 31
+  }
+]
